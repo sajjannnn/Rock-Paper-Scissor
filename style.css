@@ -1,0 +1,63 @@
+*{
+    background-color: #412B6B;
+    color: #211832;
+}
+body{
+    display: flex;
+    flex-direction: column;
+
+}
+#decision, h1{
+     display: flex;
+     justify-content: center;
+     padding : 30px;
+     font-family: monaco, monospace;
+     border-radius: 20px;
+     background-color: #F25912;
+}
+#reset-score{
+     display: flex;
+     justify-content: center;
+     
+}
+button.reset-game, #score-card{
+    border-radius: 15px;
+     background-color: #F25912;
+     margin: 10px;
+
+}
+span.player-me{
+     display: flex;
+    flex-direction: column;
+    background-color: #5C3E94;
+
+    
+}
+span.computer-img{
+     display: flex;
+    flex-direction: column;
+    background-color: #5C3E94;
+
+}
+div.two-images{
+     display: flex;
+     justify-content: space-evenly;
+     padding-top: 100px;
+     padding-bottom: 100px;
+}
+div button, div span{
+    padding: 20px;
+}
+#scissor, #paper ,#stone{
+    background-color: #211832;
+    border-radius: 15px;
+
+}
+#oppo{
+    margin-top: 17px;
+    padding: 40px 0px 40px 70px;
+    pad
+}
+span.options{
+    margin-top: 17px;
+}
